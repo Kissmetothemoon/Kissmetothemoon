@@ -2,9 +2,6 @@
 
 [![Homepage](https://img.shields.io/badge/Homepage-kissmetothemoon.github.io-4362F6?style=flat)](https://kissmetothemoon.github.io)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=3PW4loAAAAAJ)
-[![Xiaohongshu](https://img.shields.io/badge/Xiaohongshu-小红书-FF2442?style=flat)](https://www.xiaohongshu.com/user/profile/68cba2df000000002102beb5)
-
-[X · @kiss_tothemoon](https://x.com/kiss_tothemoon) · [Douyin · kissmetothemoon](https://www.douyin.com/user/MS4wLjABAAAA8cnsA7Uh2KaHoVrkqyjtc7Rtn8PvaF9T3MgYzR6EKIKU6Y5YaC514rhnTFYbHAu5)
 
 **Email** · [yanruo.f@gmail.com](mailto:yanruo.f@gmail.com) · [ynfeng@buaa.edu.cn](mailto:ynfeng@buaa.edu.cn)
 
@@ -19,8 +16,6 @@ I'm a PhD student at **Beihang University** and an intern at **ByteDance-PH**. I
 | **AAAI 2027** | **[Approximate Speculative Decoding](https://arxiv.org/abs/2608.03447)** · [Code](https://github.com/Kissmetothemoon/ASD) |
 | **DATE 2027** | **[Beyond Autoregression: Diffusion Language Model is All Analog In-Memory Computing Need](https://arxiv.org/abs/2611.32223)** · Yubing Ye and I contributed equally. |
 | **ASP-DAC 2027** | **[ASSERT: Adaptive Stochastic Sampling for Robust Diffusion Models on Analog Compute-in-Memory Hardware](https://arxiv.org/abs/2609.00955)** · [Conference program](https://easychair.org/smart-program/ASP-DAC2027/2027-01-28.html#talk:329561) |
-
-I also enjoy photography. [Xiaohongshu](https://www.xiaohongshu.com/user/profile/68cba2df000000002102beb5)
 
 <!-- 可选：贡献蛇形动画（由 .github/workflows/snake.yml 每日自动生成）。
      学术风做减法时可整段删除。 -->
@@ -58,4 +53,8 @@ model.generate(..., assistant_model=draft,
 <!-- BLOG-POST-LIST:END -->
 *(auto-updated daily from [my homepage](https://kissmetothemoon.github.io) via GitHub Actions)*
 
+### Social profiles
 
+Outside the lab, I enjoy photography.
+
+[Douyin · kissmetothemoon](https://www.douyin.com/user/MS4wLjABAAAA8cnsA7Uh2KaHoVrkqyjtc7Rtn8PvaF9T3MgYzR6EKIKU6Y5YaC514rhnTFYbHAu5) · [Xiaohongshu](https://www.xiaohongshu.com/user/profile/68cba2df000000002102beb5) · [X · @kiss_tothemoon](https://x.com/kiss_tothemoon)
