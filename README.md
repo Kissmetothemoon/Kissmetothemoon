@@ -4,7 +4,7 @@
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=3PW4loAAAAAJ)
 [![Xiaohongshu](https://img.shields.io/badge/Xiaohongshu-小红书-FF2442?style=flat)](https://www.xiaohongshu.com/user/profile/68cba2df000000002102beb5)
 
-[X · @kiss_tothemoon](https://x.com/kiss_tothemoon) · [Douyin · kissmetothemoon](https://www.douyin.com/search/kissmetothemoon?type=user)
+[X · @kiss_tothemoon](https://x.com/kiss_tothemoon) · [Douyin · kissmetothemoon](https://www.douyin.com/user/MS4wLjABAAAA8cnsA7Uh2KaHoVrkqyjtc7Rtn8PvaF9T3MgYzR6EKIKU6Y5YaC514rhnTFYbHAu5)
 
 **Email** · [yanruo.f@gmail.com](mailto:yanruo.f@gmail.com) · [ynfeng@buaa.edu.cn](mailto:ynfeng@buaa.edu.cn)
 
