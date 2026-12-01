@@ -1,4 +1,4 @@
-*Efficient LLM inference, from algorithms to silicon.*
+# Yuannuo Feng · 冯源诺
 
 [![Homepage](https://img.shields.io/badge/Homepage-kissmetothemoon.github.io-4362F6?style=flat)](https://kissmetothemoon.github.io)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=3PW4loAAAAAJ)
@@ -9,10 +9,15 @@
 
 I'm a PhD student at **Beihang University** and an intern at **ByteDance-PH**. I study how to make language model inference faster across languages and more reliable on analog hardware.
 
-- **DATE 2027** accepted our paper on diffusion language models for analog in-memory computing. In hybrid measurements on a 16-chip eFlash system, diffusion models tolerated 1.4–3× as much weight noise as comparable autoregressive models. [Read the paper on arXiv](https://arxiv.org/abs/2611.32223).
-- **WorldDraft** studies why parallel drafting speeds up English much more than Telugu. We trace part of the gap to words split across many tokens and use word-continuation counts to guide the draft. Preprint coming soon. [Project page and interactive demo](https://kissmetothemoon.github.io/worlddraft-page/) · [Code](https://github.com/Kissmetothemoon/WorldDraft)
+### Accepted papers · 2027
 
-I also enjoy photography. [Xiaohongshu](https://www.xiaohongshu.com/user/profile/68cba2df000000002102beb5) · [Douyin](https://www.douyin.com/user/self?from_tab_name=kissmetothemoon)
+| Venue | Paper |
+| --- | --- |
+| **AAAI 2027** | **[Approximate Speculative Decoding](https://arxiv.org/abs/2608.03447)** · [Code](https://github.com/Kissmetothemoon/ASD) |
+| **DATE 2027** | **[Beyond Autoregression: Diffusion Language Model is All Analog In-Memory Computing Need](https://arxiv.org/abs/2611.32223)** · Yubing Ye and I contributed equally. |
+| **ASP-DAC 2027** | **[ASSERT: Adaptive Stochastic Sampling for Robust Diffusion Models on Analog Compute-in-Memory Hardware](https://arxiv.org/abs/2609.00955)** · [Conference program](https://easychair.org/smart-program/ASP-DAC2027/2027-01-28.html#talk:329561) |
+
+I also enjoy photography. [Xiaohongshu](https://www.xiaohongshu.com/user/profile/68cba2df000000002102beb5)
 
 Contact me at **yanruo.f@gmail.com** or **ynfeng@buaa.edu.cn**.
 
@@ -32,7 +37,7 @@ Contact me at **yanruo.f@gmail.com** or **ynfeng@buaa.edu.cn**.
 
 **WorldDraft** adds word-continuation counts to a parallel drafter before verification. On Qwen3-8B, it raises single-request speedup in Telugu from 1.08× to 1.62× with public DFlash. [Code and results](https://github.com/Kissmetothemoon/WorldDraft) · [Interactive demo](https://kissmetothemoon.github.io/worlddraft-page/#block-demo)
 
-**[ASD](https://github.com/Kissmetothemoon/ASD)** — Approximate Speculative Decoding acceptance policy ([arXiv:2608.03447](https://arxiv.org/abs/2608.03447)).
+**[ASD](https://github.com/Kissmetothemoon/ASD)** — AAAI 2027 paper and reference implementation ([arXiv:2608.03447](https://arxiv.org/abs/2608.03447)).
 Relaxes strict greedy verification by admitting draft tokens whose regret stays within a per-request bounded budget; exact verification is recovered at budget B = 0. Apache-2.0.
 
 **[SetCommit](https://github.com/Kissmetothemoon/SetCommit)** — coordinated token commitments for few-step diffusion LM decoding ([blog post](https://kissmetothemoon.github.io/blog/2026/setcommit-coordinated-token-commitments/)).
