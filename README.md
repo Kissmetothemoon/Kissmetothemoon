@@ -46,6 +46,13 @@ model.generate(..., assistant_model=draft,
     assistant_asd_budget=2.0, assistant_asd_local_ratio=0.25, assistant_asd_max_mismatches=2)
 ```
 
+### Open-source contributions
+
+- **Sentence Transformers** — Fixed an MS MARCO training example that could use the same passage as both a positive and a hard negative for one query. [PR #4722](https://github.com/huggingface/sentence-transformers/pull/4722)
+- **lmms-eval** — Documented how to interpret evaluation logs: a single text answer is stored as a string in JSONL, but the scorer receives a list. [PR #2019](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2019)
+
+[All merged upstream PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AKissmetothemoon+-user%3AKissmetothemoon&type=pullrequests)
+
 ### 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->- [SetCommit: Coordinating Parallel Token Commitments in Few-Step Diffusion Language Models](https://kissmetothemoon.github.io/blog/2026/setcommit-coordinated-token-commitments/) (2026-10-22)
